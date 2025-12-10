@@ -1,0 +1,31 @@
+.create-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+  padding: 20px;
+}
+
+.create-card {
+  width: 750px;
+  padding: 32px;
+  animation: fadeIn 0.5s ease;
+  border-radius: 22px !important;
+  backdrop-filter: blur(14px);
+}
+
+.create-title {
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.input-field {
+  margin-bottom: 25px;
+}
+
+.submit-btn {
+  margin-top: 10px;
+  height: 50px;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  border-radius: 12px !important;
+}

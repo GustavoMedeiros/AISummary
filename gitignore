@@ -1,0 +1,27 @@
+Node
+
+node_modules/ dist/ .vite/
+
+React
+
+.DS_Store .env .local
+
+Logs
+
+logs/ *.log
+
+IDEs
+
+.vscode/ .idea/
+
+Java
+
+target/ .log .pid
+
+H2
+
+.db .mv.db *.h2.db
+
+OS
+
+Thumbs.db
