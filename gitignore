@@ -25,3 +25,5 @@ H2
 OS
 
 Thumbs.db
+
+backend/src/main/resources/application.properties
